@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="cs" data-title-cs="Martin Palla – Aplikace" data-title-en="Martin Palla – Apps">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Martin Palla – Aplikace</title>
+<meta name="description" content="Mobilní aplikace Martina Pally / Mobile apps by Martin Palla.">
+<link rel="icon" href="assets/img/dataview/favicon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+<script src="assets/js/lang.js" defer></script>
+</head>
+<body>
+
+<!-- Horní lišta s přepínačem jazyka -->
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="./">Martin Palla</a>
+    <nav>
+      <a href="#apps"><span lang="cs">Aplikace</span><span lang="en">Apps</span></a>
+      <a href="#contact"><span lang="cs">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Jazyk / Language">
+      <button type="button" data-set="cs" aria-pressed="true">CS</button><button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <h1 lang="cs">Mobilní aplikace</h1>
+    <h1 lang="en">Mobile apps</h1>
+    <p class="lead" lang="cs">Vítejte. Najdete tu mé aplikace pro Android – popis, snímky obrazovky, podrobné návody a zásady ochrany soukromí.</p>
+    <p class="lead" lang="en">Welcome. Here you will find my Android apps – descriptions, screenshots, detailed guides and privacy policies.</p>
+  </section>
+
+  <!-- Přehled aplikací. Další aplikaci přidáte zkopírováním jedné <article class="card"> -->
+  <section id="apps">
+    <h2 lang="cs">Moje aplikace</h2>
+    <h2 lang="en">My apps</h2>
+
+    <div class="grid">
+
+      <!-- Karta: DataView -->
+      <article class="card">
+        <a href="dataview/"><img src="assets/img/dataview/feature.png" alt="DataView – Sensor Dashboard" width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3>DataView – Sensor Dashboard</h3>
+          <p lang="cs">Přehledný dashboard pro data ze senzorů: grafy, hodnoty, upozornění. Světlý i tmavý režim.</p>
+          <p lang="en">A clear dashboard for sensor data: charts, values and alerts. Light and dark theme.</p>
+          <div class="actions">
+            <a class="btn" href="dataview/"><span lang="cs">Otevřít stránku aplikace</span><span lang="en">Open app page</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Karta: Mood Swing -->
+      <article class="card">
+        <a href="moodswing/"><img src="assets/img/moodswing/feature.webp" alt="Mood Swing" width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3>Mood Swing</h3>
+          <p lang="cs">Pohodová logická hra: měň emoji nálady a doveď je do cíle. 1000 levelů, editor vlastních levelů a levely od hráčů.</p>
+          <p lang="en">A relaxing puzzle game: change the emoji's moods and guide them home. 1000 levels, a level editor and levels by other players.</p>
+          <div class="actions">
+            <a class="btn" href="moodswing/"><span lang="cs">Otevřít stránku hry</span><span lang="en">Open game page</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Karta: Moje recepty – kuchařka (vydáno na Google Play 3. 12. 2026) -->
+      <article class="card">
+        <a href="kucharka/"><img lang="cs" src="assets/img/kucharka/feature-cs.webp" alt="Moje recepty – kuchařka" width="1024" height="500" loading="lazy"><img lang="en" src="assets/img/kucharka/feature-en.webp" alt="My Recipes – Cookbook" width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3><span lang="cs">Moje recepty – kuchařka</span><span lang="en">My Recipes – Cookbook</span></h3>
+          <p lang="cs">Osobní kuchařka: recepty i z fotky, vaření s minutkou, nákupní seznam a spíž. Ve 20 jazycích a bez internetu.</p>
+          <p lang="en">A personal cookbook: recipes even from a photo, cooking timers, shopping list and pantry. In 20 languages and offline.</p>
+          <div class="actions">
+            <a class="btn" href="kucharka/"><span lang="cs">Otevřít stránku aplikace</span><span lang="en">Open app page</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Karta: Lezouni (zatím ve vývoji; po vydání odebrat třídu „soon“ a štítek) -->
+      <article class="card soon">
+        <a href="lezouni/"><img src="assets/img/lezouni/feature.webp" alt="Lezouni" width="1024" height="500" loading="lazy"></a>
+        <div class="body">
+          <h3>Lezouni</h3>
+          <p lang="cs"><strong>Připravujeme.</strong> Roztomilá logická hra s červíky: 650 levelů v 8 světech, denní výzva, žebříčky, editor levelů a levely od hráčů.</p>
+          <p lang="en"><strong>Coming soon.</strong> A cute worm puzzle game: 650 levels in 8 worlds, a daily challenge, leaderboards, a level editor and levels by other players.</p>
+          <div class="actions">
+            <a class="btn" href="lezouni/"><span lang="cs">Otevřít stránku hry</span><span lang="en">Open game page</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Zástupná karta pro budoucí aplikace -->
+      <article class="card soon">
+        <div class="body">
+          <h3 lang="cs">Další aplikace připravuji</h3>
+          <h3 lang="en">More apps coming</h3>
+          <p lang="cs">Sem přibudou další aplikace.</p>
+          <p lang="en">More apps will appear here.</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Kontakt a údaje o provozovateli (shodné s údaji v Google Play Console) -->
+  <section id="contact">
+    <h2 lang="cs">Kontakt a provozovatel</h2>
+    <h2 lang="en">Contact and developer information</h2>
+    <p lang="cs">Dotazy, nápady nebo hlášení chyb: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a></p>
+    <p lang="en">Questions, ideas or bug reports: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a></p>
+
+    <div class="contact-box">
+      <h3 lang="cs">Provozovatel aplikací</h3>
+      <h3 lang="en">App developer</h3>
+      <address>
+        <strong>Martin Palla</strong><br>
+        Sadová 1520<br>
+        769 01 Holešov<br>
+        <span lang="cs">Česká republika</span><span lang="en">Czech Republic</span><br>
+        E-mail: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>
+      </address>
+      <p class="muted" lang="cs">Aplikace vyvíjí a vydává podnikající fyzická osoba, IČO: 30260957.</p>
+      <p class="muted" lang="en">The apps are developed and published by a sole trader, company ID (IČO): 30260957.</p>
+
+      <h3 lang="cs">Platby a vrácení peněz</h3>
+      <h3 lang="en">Payments and refunds</h3>
+      <p lang="cs">Nákupy v aplikacích (např. jednorázová verze PRO v DataView nebo mince v Mood Swing) probíhají výhradně přes Google Play. Platbu zpracovává Google a vrácení peněz se řídí <a href="https://support.google.com/googleplay/answer/2479637">pravidly Google Play pro vrácení peněz</a>. S problémem s nákupem se můžete obrátit i přímo na mě e-mailem – odpovídám obvykle do 3 pracovních dnů.</p>
+      <p lang="en">In-app purchases (e.g. the one-time PRO version in DataView or coins in Mood Swing) are made exclusively through Google Play. Payments are processed by Google and refunds follow the <a href="https://support.google.com/googleplay/answer/2479637">Google Play refund policy</a>. You can also contact me directly by e-mail about any purchase problem – I usually reply within 3 business days.</p>
+
+      <h3 lang="cs">Ochrana soukromí</h3>
+      <h3 lang="en">Privacy</h3>
+      <p lang="cs"><a href="https://martasecek-dotcom.github.io/privacy-policy-DataView/">Zásady ochrany soukromí – DataView</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-Mood-Swing/?lang=cs">Zásady ochrany soukromí – Mood Swing</a> · <a href="moodswing/pravidla/?lang=cs">Pravidla používání – Mood Swing</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-moje-recepty-kucharka/?lang=cs">Zásady ochrany soukromí – Moje recepty</a> · <a href="kucharka/pravidla/?lang=cs">Pravidla používání – Moje recepty</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-lezouni/?lang=cs">Zásady ochrany soukromí – Lezouni</a> · <a href="lezouni/pravidla/?lang=cs">Pravidla používání – Lezouni</a></p>
+      <p lang="en"><a href="https://martasecek-dotcom.github.io/privacy-policy-DataView/">Privacy policy – DataView</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-Mood-Swing/?lang=en">Privacy policy – Mood Swing</a> · <a href="moodswing/pravidla/?lang=en">Terms of use – Mood Swing</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-moje-recepty-kucharka/?lang=en">Privacy policy – My Recipes</a> · <a href="kucharka/pravidla/?lang=en">Terms of use – My Recipes</a><br><a href="https://martasecek-dotcom.github.io/privacy-policy-lezouni/?lang=en">Privacy policy – Lezouni</a> · <a href="lezouni/pravidla/?lang=en">Terms of use – Lezouni</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Martin Palla</p>
+    <p class="small" lang="cs">Google Play a logo Google Play jsou ochranné známky společnosti Google LLC. ThingSpeak je ochranná známka společnosti The MathWorks, Inc. Uvedené aplikace nejsou s těmito společnostmi spojeny ani jimi schváleny.</p>
+    <p class="small" lang="en">Google Play and the Google Play logo are trademarks of Google LLC. ThingSpeak is a trademark of The MathWorks, Inc. The apps listed here are not affiliated with or endorsed by these companies.</p>
+  </div>
+</footer>
+
+</body>
+</html>
