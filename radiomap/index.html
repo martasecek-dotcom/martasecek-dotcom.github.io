@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="cs" data-title-cs="RadioMap Contact – mapa stanic, převáděčů a pokrytí" data-title-en="RadioMap Contact – stations, repeaters and coverage map">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RadioMap Contact – mapa stanic, převáděčů a pokrytí</title>
+<meta name="description" content="RadioMap Contact: mapa radioamatérských stanic, převáděčů a majáků pro Android s výpočtem pokrytí podle terénu, výškovým profilem trasy a pásmy CB a PMR446 / Amateur radio stations, repeaters and terrain coverage map for Android.">
+<link rel="icon" href="../assets/img/radiomap/favicon.png">
+<link rel="apple-touch-icon" href="../assets/img/radiomap/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../assets/img/radiomap/favicon.png" alt="" width="28" height="28">Martin Palla</a>
+    <nav>
+      <a href="#features"><span lang="cs">Funkce</span><span lang="en">Features</span></a>
+      <a href="#guide"><span lang="cs">Návod</span><span lang="en">Guide</span></a>
+      <a href="#legal"><span lang="cs">Soukromí</span><span lang="en">Privacy</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Jazyk / Language">
+      <button type="button" data-set="cs" aria-pressed="true">CS</button><button type="button" data-set="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== Úvod ===== -->
+  <section class="hero">
+    <img class="hero-img" src="../assets/img/radiomap/feature.webp" alt="RadioMap Contact" width="1024" height="500">
+    <h1 style="margin-top:20px">RadioMap Contact</h1>
+    <p class="lead" lang="cs">Mapa radioamatérských stanic, převáděčů a majáků s výpočtem pokrytí podle terénu. Zjistíš, kam z kopce dosáhneš, jak silný signál čekat a jestli se dvě stanice „uvidí“.</p>
+    <p class="lead" lang="en">A map of amateur radio stations, repeaters and beacons with terrain-based coverage. Find out how far you reach from a hill, what signal strength to expect and whether two stations can “see” each other.</p>
+    <!-- Aplikace se zatím připravuje (uzavřené testování). Po vydání sem přijde
+         odkaz do Google Play a snímky obrazovky a z karty na hlavní stránce
+         se odebere třída „soon“. -->
+    <p class="note" lang="cs"><strong>Připravujeme.</strong> Aplikace je ve fázi testování a brzy bude k dispozici na Google Play.</p>
+    <p class="note" lang="en"><strong>Coming soon.</strong> The app is being tested and will soon be available on Google Play.</p>
+    <a class="btn secondary" href="#guide"><span lang="cs">Jak aplikaci používat</span><span lang="en">How to use the app</span></a>
+  </section>
+
+  <!-- ===== Funkce ===== -->
+  <section id="features">
+    <h2 lang="cs">Co aplikace nabízí</h2><h2 lang="en">What the app offers</h2>
+    <div class="features">
+      <div class="feature"><h3 lang="cs">Stanice na mapě</h3><h3 lang="en">Stations on a map</h3>
+        <p lang="cs">Vlastní stanice, převáděče a majáky s kmitočty, druhy provozu a rozvrhem vysílání. Filtr podle pásma (6 m, 2 m, 70 cm, 23 cm, KV, CB, PMR) a druhu provozu.</p>
+        <p lang="en">Your stations, repeaters and beacons with frequencies, modes and schedules. Filter by band (6 m, 2 m, 70 cm, 23 cm, HF, CB, PMR) and mode.</p></div>
+      <div class="feature"><h3 lang="cs">Pokrytí podle terénu</h3><h3 lang="en">Terrain coverage</h3>
+        <p lang="cs">Dosah vysílače spočítaný z výškových dat Copernicus DEM, do 10, 25, 50 nebo 100 km.</p>
+        <p lang="en">Transmitter range computed from Copernicus DEM elevation data, up to 10, 25, 50 or 100 km.</p></div>
+      <div class="feature"><h3 lang="cs">Síla signálu</h3><h3 lang="en">Signal strength</h3>
+        <p lang="cs">Odhad síly signálu v S-stupních podle výkonu, antény a útlumu terénem – na mapě v 10 barvách.</p>
+        <p lang="en">Estimated signal strength in S-units from power, antenna and terrain loss – shown on the map in 10 colours.</p></div>
+      <div class="feature"><h3 lang="cs">Výškový profil trasy</h3><h3 lang="en">Path profile</h3>
+        <p lang="cs">Profil terénu mezi dvěma body se zakřivením Země a Fresnelovou zónou. Ukáže, jestli spojení překáží kopec.</p>
+        <p lang="en">Terrain profile between two points with Earth curvature and the Fresnel zone. Shows whether a hill blocks the path.</p></div>
+      <div class="feature"><h3 lang="cs">CB a PMR446</h3><h3 lang="en">CB and PMR446</h3>
+        <p lang="cs">80 kanálů CB a 16 kanálů PMR446, výběr více kanálů najednou.</p>
+        <p lang="en">80 CB channels and 16 PMR446 channels, several channels can be selected at once.</p></div>
+      <div class="feature"><h3 lang="cs">Sdílení s ostatními</h3><h3 lang="en">Sharing with others</h3>
+        <p lang="cs">S účtem Google sdílíš své záznamy. Veřejné záznamy schvalují ostatní uživatelé, nesprávné jde nahlásit.</p>
+        <p lang="en">With a Google account you share your records. Public records are approved by other users; wrong ones can be reported.</p></div>
+      <div class="feature"><h3 lang="cs">Soukromí na prvním místě</h3><h3 lang="en">Privacy first</h3>
+        <p lang="cs">Přesná poloha se nikdy nesdílí – ostatní vidí jen 6místný lokátor nebo náhodně posunutý kruh.</p>
+        <p lang="en">Your exact location is never shared – others see only a 6-character locator or a randomly shifted circle.</p></div>
+      <div class="feature"><h3 lang="cs">Testovací režim</h3><h3 lang="en">Test mode</h3>
+        <p lang="cs">Vyzkoušej si vše nanečisto – testovací záznamy zůstávají jen v telefonu.</p>
+        <p lang="en">Try everything first – test records stay only on your phone.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== Návod ===== -->
+  <section id="guide">
+    <h2 lang="cs">Jak aplikaci používat</h2><h2 lang="en">How to use the app</h2>
+
+    <nav class="toc" aria-label="Obsah / Contents">
+      <strong lang="cs">Obsah – vyberte, co hledáte:</strong><strong lang="en">Contents – pick what you need:</strong>
+      <ul>
+        <li><a href="#g-zaklad"><span lang="cs">1. Začínáme</span><span lang="en">1. Getting started</span></a></li>
+        <li><a href="#g-pokryti"><span lang="cs">2. Pokrytí a výškový profil</span><span lang="en">2. Coverage and path profile</span></a></li>
+        <li><a href="#g-sdileni"><span lang="cs">3. Sdílení, schvalování a nahlašování</span><span lang="en">3. Sharing, approving and reporting</span></a></li>
+        <li><a href="#g-potize"><span lang="cs">4. Řešení potíží</span><span lang="en">4. Troubleshooting</span></a></li>
+      </ul>
+    </nav>
+
+    <details id="g-zaklad" open>
+      <summary><span lang="cs">1. Začínáme</span><span lang="en">1. Getting started</span></summary>
+      <div lang="cs">
+        <ul>
+          <li>Při prvním spuštění vybereš jazyk, zemi a režim. <strong>Testovací režim</strong> ukládá záznamy jen v telefonu, <strong>ostrý režim</strong> je umí sdílet. Obojí změníš v <strong>Nastavení</strong>.</li>
+          <li>Na záložce <strong>Stanice</strong> přidáš vlastní stanici, převáděč nebo maják. Polohu zadáš QTH lokátorem nebo výběrem na mapě.</li>
+          <li>Ke každému záznamu přidáš provozy: kmitočet, druh provozu, výkon, anténu a rozvrh. U CB a PMR vybereš kanály.</li>
+          <li>Čipy v horní liště mapy vybírají pásma, tlačítko <strong>Filtry</strong> druhy provozu a další omezení.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li>On first launch you choose the language, the country and the mode. <strong>Test mode</strong> keeps records only on your phone, <strong>live mode</strong> can share them. Change both in <strong>Settings</strong>.</li>
+          <li>On the <strong>Stations</strong> tab you add your own station, a repeater or a beacon. Enter the location as a QTH locator or pick it on the map.</li>
+          <li>Add operations to each record: frequency, mode, power, antenna and schedule. For CB and PMR you choose channels.</li>
+          <li>The chips at the top of the map select bands, the <strong>Filters</strong> button selects modes and other limits.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details id="g-pokryti">
+      <summary><span lang="cs">2. Pokrytí a výškový profil</span><span lang="en">2. Coverage and path profile</span></summary>
+      <div lang="cs">
+        <ul>
+          <li>Klepni na stanici na mapě a zvol <strong>Pokrytí</strong>. Vybereš dosah a zobrazení: pokrytí, nebo síla signálu.</li>
+          <li>Výšková data se stahují jen pro potřebnou oblast a ukládají se do telefonu. V <strong>Nastavení → Stahování dat</strong> můžeš povolit stahování jen přes Wi-Fi.</li>
+          <li>Pro výškový profil nastav u dvou stanic (nebo bodů na mapě) <strong>bod A</strong> a <strong>bod B</strong> a otevři profil.</li>
+          <li>Výpočty jsou odhad – skutečný dosah ovlivňuje i zástavba, les a počasí.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li>Tap a station on the map and choose <strong>Coverage</strong>. Pick the range and the view: coverage or signal strength.</li>
+          <li>Elevation data are downloaded only for the area needed and stored on the phone. In <strong>Settings → Data download</strong> you can allow downloads over Wi-Fi only.</li>
+          <li>For a path profile set <strong>point A</strong> and <strong>point B</strong> on two stations (or map points) and open the profile.</li>
+          <li>The results are estimates – real range also depends on buildings, forests and weather.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details id="g-sdileni">
+      <summary><span lang="cs">3. Sdílení, schvalování a nahlašování</span><span lang="en">3. Sharing, approving and reporting</span></summary>
+      <div lang="cs">
+        <ul>
+          <li>Sdílet záznamy můžeš v ostrém režimu po přihlášení účtem Google (<strong>Nastavení → Účet</strong>). Bez přihlášení si sdílené záznamy ostatních jen prohlížíš.</li>
+          <li>Veřejné záznamy (převáděče, majáky, veřejné stanice) musí schválit 5 dalších uživatelů. Každá úprava se schvaluje znovu.</li>
+          <li>Nesprávný záznam nahlásíš v jeho detailu na mapě. Záznam s aspoň 3 nahlášeními a víc nahlášeními než schváleními se skryje. Autor může údaje opravit nebo požádat o přezkoumání.</li>
+          <li>Účet a všechny sdílené záznamy smažeš v <strong>Nastavení → Účet → Smazat účet</strong>.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li>You can share records in live mode after signing in with a Google account (<strong>Settings → Account</strong>). Without signing in you can only view records shared by others.</li>
+          <li>Public records (repeaters, beacons, public stations) must be approved by 5 other users. Every change is approved again.</li>
+          <li>Report a wrong record in its detail on the map. A record with at least 3 reports and more reports than approvals is hidden. The author can correct the details or ask for a review.</li>
+          <li>Delete your account and all shared records in <strong>Settings → Account → Delete account</strong>.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details id="g-potize">
+      <summary><span lang="cs">4. Řešení potíží</span><span lang="en">4. Troubleshooting</span></summary>
+      <div lang="cs">
+        <ul>
+          <li><strong>Pokrytí se nespočítá:</strong> výšková data potřebují internet (nebo Wi-Fi, pokud je tak nastaveno). Už stažená oblast funguje i bez připojení.</li>
+          <li><strong>Nevidím sdílené záznamy:</strong> přibliž mapu a klepni na tlačítko <strong>Aktualizovat</strong>.</li>
+          <li>Jiný problém nebo nápad? Napiš na <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>.</li>
+        </ul>
+      </div>
+      <div lang="en">
+        <ul>
+          <li><strong>Coverage is not computed:</strong> elevation data need internet (or Wi-Fi if set so). An area already downloaded works offline.</li>
+          <li><strong>I can't see shared records:</strong> zoom in on the map and tap the <strong>Update</strong> button.</li>
+          <li>Another problem or an idea? Write to <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <!-- ===== Právní informace ===== -->
+  <section id="legal">
+    <h2 lang="cs">Soukromí a kontakt</h2><h2 lang="en">Privacy and contact</h2>
+    <p lang="cs"><a href="https://martasecek-dotcom.github.io/privacy-policy-radiomap-contact/">Zásady ochrany soukromí</a> · <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a></p>
+    <p lang="en"><a href="https://martasecek-dotcom.github.io/privacy-policy-radiomap-contact/">Privacy policy</a> · <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a></p>
+    <div class="contact-box">
+      <h3 lang="cs">Provozovatel aplikace</h3>
+      <h3 lang="en">App developer</h3>
+      <address>
+        <strong>Martin Palla</strong><br>
+        Sadová 1520, 769 01 Holešov, <span lang="cs">Česká republika</span><span lang="en">Czech Republic</span><br>
+        E-mail: <a href="mailto:pallamartas@seznam.cz">pallamartas@seznam.cz</a>
+      </address>
+      <p class="muted" lang="cs">Podnikající fyzická osoba, IČO: 30260957.</p>
+      <p class="muted" lang="en">Sole trader, company ID (IČO): 30260957.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">← <span lang="cs">Všechny aplikace</span><span lang="en">All apps</span></a> · © 2026 Martin Palla</p>
+    <p class="small" lang="cs">Výšková data: Copernicus DEM © DLR e.V., Airbus Defence and Space GmbH, poskytnuto v rámci programu Copernicus. Mapa: OpenFreeMap, © přispěvatelé OpenStreetMap. Výpočty pokrytí a síly signálu jsou orientační. Google Play je ochranná známka společnosti Google LLC.</p>
+    <p class="small" lang="en">Elevation data: Copernicus DEM © DLR e.V., Airbus Defence and Space GmbH, provided under the Copernicus programme. Map: OpenFreeMap, © OpenStreetMap contributors. Coverage and signal strength results are estimates. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+
+</body>
+</html>
